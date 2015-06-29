@@ -29,7 +29,7 @@
       * *wait thats not right!* => gotta do -10.
    * Review the coordinate plane in that down/right are positive, up/left are negative
 
-5. Constrain `rightButtonRight` **ASKQUESTION**: whats this offset? (-10). 
+5. Constrain `rightButtonRight` **ASK**: whats this offset? (-10). 
 
 6. Constrain `rightButtonBottom`, same deal.
 
