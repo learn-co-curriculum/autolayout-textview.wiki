@@ -11,8 +11,16 @@ Add UI elements to storyboard (**TOP TIP**: changing background color to easily 
 
 NOW before we write *ANY* CONSTRAINTS IN CODE — what must we do? (`removeConstraints` / `translatesAutoresizingMaskIntoConstraints` on `self.view`, textView, both Buttons)
 
-**@jmburges: whats the answer to "why dont we do `translatesAutoresizing...` for self.view?"** *iirc you dont have to? however im sure someone will demand a better answer.*
+**@jmburgess: whats the answer to "why dont we do `translatesAutoresizing...` for self.view?"** *iirc you dont have to? however im sure someone will demand a better answer.*
 
 Start step 2 of lab— constraining buttons (**TALKING POINTS?**: *intrinsic size*, also only needing 2 constraints per direction? [any 2 of L/R/W || T/B/H] also what about centerX+Width and centerY+Height?)
 
-**MISTAKE**: leftButtonBottom with +10 offset, run and show... (wait thats not right!), gotta do -10 [re-explain the coordinate plane in that down/right are positive, up/left are negative]
+start constraining buttons (`leftButtonLeft`, `leftButtonBottom`... 
+**MISTAKE**: `leftButtonBottom` with +10 `offset`, run and show... (wait thats not right!), gotta do -10 [re-explain the coordinate plane in that down/right are positive, up/left are negative].
+
+`rightButtonRight` **ASKQUESTION**: whats this offset? (-10). 
+
+`rightButtonBottom`, same deal.
+
+**@jmburgess: should i show them centerX/Width? or just do left/right?**
+constrain textView
