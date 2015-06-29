@@ -11,6 +11,6 @@ Add UI elements to storyboard (**TOP TIP**: changing background color to easily 
 
 NOW before we write *ANY* CONSTRAINTS IN CODE — what must we do? (`removeConstraints` / `translatesAutoresizingMaskIntoConstraints` on `self.view`, textView, both Buttons)
 
-**@jmburges: whats the answer to "why dont we do `translatesAutoresizing...` for self.view?"**
+**@jmburges: whats the answer to "why dont we do `translatesAutoresizing...` for self.view?"** iirc you dont have to? however im sure someone will demand a better answer.
 
 Start step 2 of lab— constraining buttons (**TALKING POINTS?**: *intrinsic size*, also only needing 2 constraints per direction? [any 2 of L/R/W || T/B/H] )
