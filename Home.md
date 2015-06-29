@@ -1,6 +1,6 @@
-[iOS-004 Lecture Video](https://vimeo.com/121047614) (Joe)
+[iOS-004 Review Video](https://vimeo.com/121084739) (Joe)
 
-[iOS-004 Lecture Code](https://github.com/learn-co-students/lecture-code-ios-004/tree/master/week-5/day-21/afternoon/autolayout-textview-ios-004)
+[iOS-004 Review Code](https://github.com/learn-co-students/lecture-code-ios-004/blob/master/week-5/day-21/afternoon/autolayout-textview-ios-004/textViews/textViews/ViewController.m) (ViewController.m where all code is written)
 
 
 **REVIEW WALKTHROUGH**
