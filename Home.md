@@ -7,6 +7,6 @@
 =====
 *Make a new [single view application] project? (not included in repo)*
 
-Add UI elements to storyboard (**TOP TIP**: changing background color to easily see where [text]views are), make outlets.
+Add UI elements to storyboard (**TOP TIP**: changing background color to easily see where [text]views are), make outlets, run that sucker.
 
 Start step 2 of lab— constraining buttons (**TALKING POINTS?**: *intrinsic size*, also only needing 2 constraints per direction? [any 2 of L/R/W || T/B/H] )
