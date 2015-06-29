@@ -9,7 +9,7 @@
 
 Add UI elements to storyboard (**TOP TIP**: changing background color to easily see where [text]views are), make outlets, run that sucker.
 
-**ASKQUESTION**: NOW before we write *ANY* CONSTRAINTS IN CODE — what must we do? (`removeConstraints` / `translatesAutoresizingMaskIntoConstraints` on `self.view`, textView, both Buttons)
+**ASKQUESTION**: now before we write *ANY* CONSTRAINTS IN CODE — what must we do? (`removeConstraints` / `translatesAutoresizingMaskIntoConstraints` on `self.view`, textView, both Buttons)
 
 **@jmburgess: whats the answer to "why dont we do `translatesAutoresizing...` for self.view?"** *iirc you dont have to? however im sure someone will demand a better answer.*
 
