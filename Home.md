@@ -13,4 +13,4 @@ NOW before we write *ANY* CONSTRAINTS IN CODE — what must we do? (`removeConst
 
 **@jmburges: whats the answer to "why dont we do `translatesAutoresizing...` for self.view?"** *iirc you dont have to? however im sure someone will demand a better answer.*
 
-Start step 2 of lab— constraining buttons (**TALKING POINTS?**: *intrinsic size*, also only needing 2 constraints per direction? [any 2 of L/R/W/ || T/B/H/] also what about centerX/W and centerY/H?)
+Start step 2 of lab— constraining buttons (**TALKING POINTS?**: *intrinsic size*, also only needing 2 constraints per direction? [any 2 of L/R/W || T/B/H] also what about centerX+Width and centerY+Height?)
