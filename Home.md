@@ -5,8 +5,8 @@
 
 **REVIEW WALKTHROUGH**
 =====
-*make a new [single view application] project? (not included in repo)*
+*Make a new [single view application] project? (not included in repo)*
 
-add UI elements to storyboard (**TOP TIP**: changing background color to easily see where [text]views are), make outlets.
+Add UI elements to storyboard (**TOP TIP**: changing background color to easily see where [text]views are), make outlets.
 
-start step 2 of lab— constraining buttons (**MAJOR TALKING POINTS?**: *intrinsic size*, also only needing 2 constraints per direction? [any 2 of L/R/W | T/B/H] )
+Start step 2 of lab— constraining buttons (**MAJOR TALKING POINTS?**: *intrinsic size*, also only needing 2 constraints per direction? [any 2 of L/R/W | T/B/H] )
