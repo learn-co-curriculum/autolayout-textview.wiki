@@ -5,24 +5,40 @@
 
 **REVIEW WALKTHROUGH**
 =====
-*Make a new [single view application] project? (not included in repo)*
+0. Make a new [single-view application] project **(skip-able with preparation)**
 
-Add UI elements to storyboard (**TOPTIP**: changing background color to easily see where [text]views are), make outlets, run that sucker.
+1. Add UI elements to storyboard, make outlets, run that sucker. 
+    * **TOPTIP**: change background color to easily see where [text]views are
 
-**ASKQUESTION**: now before we write *ANY* CONSTRAINTS IN CODE — what must we do? (`removeConstraints` / `translatesAutoresizingMaskIntoConstraints` on `self.view`, textView, both Buttons)
+2. **ASKQUESTION**: now before we write *ANY* CONSTRAINTS IN CODE — what must we do? 
 
-**@jmburgess: whats the answer to "why dont we do `translatesAutoresizing...` for self.view?"** *iirc you dont have to? however im sure someone will demand a better answer.*
+    * `removeConstraints` on `self.view`, textView, both Buttons
+    * `.translatesAutoresizingMaskIntoConstraints = NO` on textView, both Buttons
+    * **IFTHEYASK**: *Why don't we do `translatesAutoresizing...` on `self.view`?* 
+        * Because it borks views wrapped in `UINavigationControllers`. We need that to make sure `self.view` is the full size of the screen. If it is the only thing on, then it knows that regardless, but once it's inside of a UINavController it can get confused. tl;dr - because its bad.
 
-Start step 2 of lab— constraining buttons (**TALKINGPOINTS?**: *intrinsic size*, also only needing 2 constraints per direction? [any 2 of L/R/W || T/B/H] also what about centerX+Width and centerY+Height?)
+3. Read step 2 of lab (constraining buttons) — **ASKQUESTION**: what dimensions do we need to constrain everything? 
+  
+   * Discuss only needing 2 constraints per direction [any 2 of L/R/W || T/B/H] 
+   * Explain that centerX/centerY takes the place of LR/TB (leaving them to pair only with W/H)
+   * Explain *intrinsic size* (means we get W/H for free)
 
-start constraining buttons (`leftButtonLeft`, `leftButtonBottom`... 
-**MISTAKE**: `leftButtonBottom` with +10 `offset`, run and show... (wait thats not right!), gotta do -10 [re-explain the coordinate plane in that down/right are positive, up/left are negative].
+4. Start constraining buttons — `leftButtonLeft`, `leftButtonBottom`... 
 
-constrain `rightButtonRight` **ASKQUESTION**: whats this offset? (-10). 
+   * **MAKEMISTAKE**: constrain `leftButtonBottom` with +10 `offset`, run and show. 
+      * *wait thats not right!* => gotta do -10.
+   * Review the coordinate plane in that down/right are positive, up/left are negative
 
-constrain `rightButtonBottom`, same deal.
+5. Constrain `rightButtonRight` **ASKQUESTION**: whats this offset? (-10). 
 
-constrain textView (pending joes answer). **@jmburgess: should i show them centerX/Width? or just do left/right?**
+6. Constrain `rightButtonBottom`, same deal.
+
+7. Constrain textView. **ASKQUESTION**: What is our goal? (this is a good teaching moment here) 
+    * Do we want the TextView to be constrained on it's left + right? Or is our goal to have the TextView centered? 
+    * Another way to answer this question is, if the buttons were moved in towards the center, how should the textView react? Should it move in as well or just remain centered? 
 
 
+
+
+=====
 **@jmburgess: i see you did centerX/Width the textView first, then leftButton left/top(to TextView), then rightButton right/top(to TextView) and finally rightButtonBottom. This shows that since they're all tied together, rightButtonBottom anchors them all down to the bottom of the screen. Do you want me to do it like that? I took a procedural approach, just the way the lab is structured/how I would approach it. I could do my approach and then demonstrate this other point about anchors, showing that if we didn't constrain leftButtonBottom but its tied to textView which is tied to rightButton which is tied @ bottom > pulls everything down. Lets chat about this (not expecting a response in writing)**
