@@ -38,7 +38,10 @@
     * Another way to answer this question is, if the buttons were moved in towards the center, how should the textView react? Should it move in as well or just remain centered? 
 
 
+**BONUS**: Show them that its awesome to clean up your `viewDidLoad` by moving these out to methods. 
 
 
-=====
-**@jmburgess: i see you did centerX/Width the textView first, then leftButton left/top(to TextView), then rightButton right/top(to TextView) and finally rightButtonBottom. This shows that since they're all tied together, rightButtonBottom anchors them all down to the bottom of the screen. Do you want me to do it like that? I took a procedural approach, just the way the lab is structured/how I would approach it. I could do my approach and then demonstrate this other point about anchors, showing that if we didn't constrain leftButtonBottom but its tied to textView which is tied to rightButton which is tied @ bottom > pulls everything down. Lets chat about this (not expecting a response in writing)**
+### Extra Credit
+For the rotation one, implement this method: 
+   * `viewWillTransitionToSize:(CGSize)size withTransitionCoordinator:(id<UIViewControllerTransitionCoordinator>)coordinator`
+   * made the textViews bottomConstraint a property, removed and re-added within ^ as necessary
