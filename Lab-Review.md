@@ -52,10 +52,10 @@ For the rotation question:
    2. Now we need to access the [textViewBottom] constraint in this method. 
        * **ASKQUESTION**: how do we make a variable accessible to multiple methods in a class? 
           * Answer: make it a property. 
-   4. call `animateAlongsideTransition:completion:` on `coordinator` and auto-complete the animationBlock. put nil in the completion (we don't need it).
+   4. call `animateAlongsideTransition:completion:` on `coordinator` and auto-complete the animationBlock. Put nil in the completion (we don't need it).
         * **ASKQUESTION**: How should we change this constraint? remove/re-add or just edit it?
           * Answer: edit the constant. (it's just padding, cleaner/easier to edit)
-   5. Make an if statement for portrait/landscape, make the change accordingly (see below)
+   5. Get the orientation, make the `constant` change within an if statement for portrait/landscape (see below)
 
 ```obj-c
 -(void) viewWillTransitionToSize:(CGSize)size withTransitionCoordinator:(id<UIViewControllerTransitionCoordinator>)coordinator
