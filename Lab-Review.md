@@ -42,6 +42,36 @@
 
 
 ### Extra Credit
-For the rotation one, implement this method: 
-   * `viewWillTransitionToSize:(CGSize)size withTransitionCoordinator:(id<UIViewControllerTransitionCoordinator>)coordinator`
-   * made the textViews bottomConstraint a property, removed and re-added within ^ as necessary
+For the rotation question: 
+   1. implement `viewWillTransitionToSize:withTransitionCoordinator:`. **dont forget to call it on `super`**, as we do with most other view life-cycle methods.
+       * Log it and run so we can "make sure" that it fires on orientation change (spoiler: it does) 
+   2. Now we need to access the [textViewBottom] constraint in this method. 
+       * **ASKQUESTION**: how do we make a variable accessible to multiple methods in a class? 
+          * Answer: make it a property. 
+   4. call `animateAlongsideTransition:completion:` on `coordinator` and auto-complete the animationBlock. put nil in the completion (we don't need it).
+        * **ASKQUESTION**: How should we change this constraint? remove/re-add or just edit it?
+          * Answer: edit the constant. (it's just padding, cleaner/easier to edit)
+   5. Make an if statement for portrait/landscape, make the change accordingly (see below)
+
+```obj-c
+-(void) viewWillTransitionToSize:(CGSize)size withTransitionCoordinator:(id<UIViewControllerTransitionCoordinator>)coordinator
+{
+  [super viewWillTransitionToSize:size withTransitionCoordinator:coordinator];
+    
+  [coordinator animateAlongsideTransition:^(id<UIViewControllerTransitionCoordinatorContext> context)
+    {
+        UIInterfaceOrientation orientation = [[UIApplication sharedApplication] statusBarOrientation];
+        
+        if(UIInterfaceOrientationIsPortrait(orientation))
+        {
+            NSLog(@"switching to portrait");
+            self.textViewBottom.constant = -20;
+        }
+        else if(UIInterfaceOrientationIsLandscape(orientation))
+        {
+            NSLog(@"switching to landscape");
+            self.textViewBottom.constant = -10;
+        }
+    } completion:nil];
+}
+```
