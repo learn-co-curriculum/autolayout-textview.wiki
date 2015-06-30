@@ -3,6 +3,10 @@
 [iOS-004 Review Code](https://github.com/learn-co-students/lecture-code-ios-004/blob/master/week-5/day-21/afternoon/autolayout-textview-ios-004/textViews/textViews/ViewController.m) (`ViewController.m` where all code is written)
 
 
+[iOS-0615 Review Video](http://vimeo.com/132245393) (Tom)
+
+[iOS-0615 Review Code](https://github.com/learn-co-students/lecture-code-ios-0615/blob/master/day-22/autolayout-textView-review/playingWithAutolayout/ViewController.m) (`ViewController.m`)
+
 **REVIEW WALKTHROUGH**
 =====
 0. Make a new [single-view application] project **(skip-able with preparation)**
